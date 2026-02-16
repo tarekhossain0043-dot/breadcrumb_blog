@@ -1,0 +1,1 @@
+.fb-count-down-wrapper .fb-count-down-item{align-items:center;display:flex;flex-direction:column;justify-content:center;position:relative;text-align:center}.fb-count-down-wrapper .fb-count-down-item:last-child:before{display:none}.fb-count-down-wrapper .fb-count-down-item:before{position:absolute;right:0;top:50%;transform:translateY(-50%)}

@@ -1,0 +1,1 @@
+.fb-marquee-swiper:after,.fb-marquee-swiper:before{content:"";height:100%;pointer-events:none;position:absolute;top:0;z-index:2}.fb-marquee-swiper .swiper-wrapper{height:auto;transition-timing-function:linear!important;will-change:transform}.fb-marquee-swiper .swiper-wrapper .swiper-slide{align-items:center;display:flex;justify-content:center;padding:0 10px;width:12rem}

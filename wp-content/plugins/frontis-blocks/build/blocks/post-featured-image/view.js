@@ -1,0 +1,1 @@
+!function(){"use strict";function t(){document.querySelectorAll(".fb-post-featured-image-block").forEach(t=>{t.hasAttribute("data-initialized")||t.setAttribute("data-initialized","true")})}"loading"===document.readyState?document.addEventListener("DOMContentLoaded",t):t(),window.reinitPostFeaturedImageBlocks=t}();
